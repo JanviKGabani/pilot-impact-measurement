@@ -2,6 +2,7 @@
 Step 11 (optional) - Streamlit dashboard for the project.
 
 Run (after `python run_all.py`):   streamlit run streamlit_app.py
+Hosted copy: https://janvi-pilot-impact.streamlit.app (rebuilds the simulated data on first start)
 
 The dashboard does no analysis of its own. It shows the outputs Steps 1-10 saved (tables, figures,
 key_numbers.json, results.md) and the simulated DuckDB database. The one live calculation is

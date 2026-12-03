@@ -6,6 +6,8 @@ When a contact center pilots a change, such as a new agent tool, a script or a r
 1. **Against a known truth.** A simulated airline reservations network (40 centers, 52 weeks) has a pilot at 10 centers with a built-in −5% effect on average handle time (AHT). Because the true effect is known, every method can be graded on how close it gets.
 2. **Against published research.** Each method is re-run on a well-known public dataset, and the result is compared, number by number, with the published paper.
 
+**Live dashboard:** https://janvi-pilot-impact.streamlit.app (it may take about 30 seconds to wake up if nobody has visited recently).
+
 Every number in this README and in [`results.md`](results.md) is written by the code. Nothing is typed in by hand.
 
 > The contact-center data is **simulated**. It is not real company data. The three public datasets are cited [below](#data-sources).
