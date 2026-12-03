@@ -1,0 +1,13 @@
+quantity,published,this_project
+Gap in 2000 (packs per person),about -26 packs,-25.7
+Average gap 1989-2000,almost -20 packs,-19.0
+Average gap as % of synthetic,approximately -25%,-23.9%
+California pre-1989 MSPE,about 3,3.08
+Median donor pre-1989 MSPE,about 6,6.80
+Worst pre-1989 fit,"New Hampshire, MSPE 3437","New Hampshire, MSPE 3437"
+California post/pre MSPE ratio,about 130,129.0
+Placebo p-value (ratio rank / 39),1/39 = 0.026,1/39 = 0.026
+Placebos kept at 20x MSPE cutoff,34,34
+Placebos kept at 5x cutoff,29,28
+Placebos kept at 2x cutoff,19,17
+2x cutoff: California's rank (most negative avg gap),5% (California's gap is the most negative of 20),1 of 18 (p = 0.056)

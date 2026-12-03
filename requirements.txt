@@ -1,0 +1,8 @@
+# Colab already ships pandas, numpy, scipy, statsmodels and matplotlib; duckdb may need installing.
+pandas>=2.0
+numpy>=1.26
+scipy>=1.11
+statsmodels>=0.14
+matplotlib>=3.8
+duckdb>=1.0
+streamlit>=1.50   # Step 11 dashboard only (optional)

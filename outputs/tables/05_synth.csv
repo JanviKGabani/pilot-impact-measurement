@@ -1,0 +1,2 @@
+method,estimate_sec,se_sec,ci95_low,ci95_high,ci95_width,p_value,true_effect_sec,truth_in_ci
+Synthetic control (C02 only),-39.52,,,,,0.0323,-32.25,

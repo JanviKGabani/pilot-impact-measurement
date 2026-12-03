@@ -1,0 +1,2 @@
+method,estimate_sec,se_sec,ci95_low,ci95_high,ci95_width,p_value,true_effect_sec,truth_in_ci
+"Diff-in-diff (TWFE, center-clustered SE)",-34.58,4.74,-43.87,-25.3,18.58,2.917954400631139e-13,-34.22,True

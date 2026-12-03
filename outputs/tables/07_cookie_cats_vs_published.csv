@@ -1,0 +1,9 @@
+quantity,published,this_project
+1-day retention gate_30,0.4482,0.4482
+1-day retention gate_40,0.4423,0.4423
+"P(gate_30 better), 500 whole-data resamples",0.946,0.964
+"P(gate_30 better), 10,000 within-group resamples",-,0.9612
+7-day retention gate_30,0.1902,0.1902
+7-day retention gate_40,0.1820,0.1820
+"P(gate_30 better), 500 whole-data resamples",1.000,1.000
+"P(gate_30 better), 10,000 within-group resamples",-,0.9994
