@@ -27,6 +27,17 @@ st.set_page_config(page_title="Measuring pilot impact", layout="wide")
 
 
 # ---------------------------------------------------------------- data (cached)
+@st.cache_resource
+def ensure_simulated_data() -> None:
+    """The simulated data and DuckDB file are not stored in the repository (.gitignore). On a fresh
+    copy, such as the hosted Streamlit Cloud app, rebuild them with Step 1: fixed seed, about a second,
+    and it reproduces exactly the committed results."""
+    if not (CFG.DB_PATH.exists() and (CFG.SIM_DIR / "ground_truth.json").exists()):
+        from src import step01_data
+        with st.spinner("First start: rebuilding the simulated data (about a second)..."):
+            step01_data.run()
+
+
 @st.cache_data
 def load_outputs() -> dict:
     need = [T / "key_numbers.json", T / "06_method_comparison.csv", CFG.RESULTS_MD, CFG.DB_PATH,
@@ -72,6 +83,7 @@ def table(name: str) -> None:
         st.info(f"{name} not found: run the step that makes it.")
 
 
+ensure_simulated_data()
 data = load_outputs()
 st.title("Measuring pilot impact in customer care")
 st.caption("A/B testing, CUPED, difference-in-differences and synthetic control: graded against a known truth "
