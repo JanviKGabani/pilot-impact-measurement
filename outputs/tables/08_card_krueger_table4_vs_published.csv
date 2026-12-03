@@ -1,0 +1,3 @@
+model,published,this_project,estimate_match,se_match
+(i) no controls,2.33 (1.19),2.33 (1.19),True,True
+(ii) chain + ownership,2.30 (1.20),2.30 (1.20),True,True

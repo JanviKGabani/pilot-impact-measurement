@@ -1,0 +1,7 @@
+method,design,effect_for,estimate_sec,ci95_low,ci95_high,ci95_width,p_value,true_effect_sec,error_sec,error_pct_of_truth,truth_in_ci
+A/B t-test (Welch),"Randomized, 200 agents",Agents,-33.0,-52.27,-13.74,38.54,0.0008804658561062174,-30.63,-2.37,-7.7,True
+CUPED,Randomized + pre-period covariate,Agents,-30.22,-37.08,-23.36,13.72,1.4184635799904857e-15,-30.63,0.41,1.3,True
+"Diff-in-diff (TWFE, center-clustered SE)","Non-random, 10 of 40 centers",Pilot centers,-34.58,-43.87,-25.3,18.58,2.917954400631139e-13,-34.22,-0.36,-1.1,True
+Synthetic control,"Non-random, 1 center",One center,-39.52,,,,0.0323,-32.25,-7.27,-22.5,
+Naive: pilot vs other after launch,"Non-random, no adjustment",Pilot centers,53.94,,,,,-34.22,88.16,257.6,
+Naive: pilot before vs after,"Non-random, no control group",Pilot centers,-31.51,,,,,-34.22,2.71,7.9,

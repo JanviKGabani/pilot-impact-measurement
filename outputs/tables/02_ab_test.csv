@@ -1,0 +1,2 @@
+method,estimate_sec,se_sec,ci95_low,ci95_high,ci95_width,p_value,true_effect_sec,truth_in_ci
+A/B t-test (Welch),-33.0,9.77,-52.27,-13.74,38.54,0.0008804658561062174,-30.63,True
